@@ -1,0 +1,26 @@
+[
+    {
+        "text": "What is the largest planet in our solar system?",
+        "choices": ["A) Mars", "B) Jupiter", "C) Saturn", "D) Earth"],
+        "answer": "B",
+        "category": "Science"
+    },
+    {
+        "text": "What does CLI stand for?",
+        "choices": ["A) Command Line Interface", "B) Central Logic Index", "C) Computer Language Input", "D) Code Launch Initiative"],
+        "answer": "A",
+        "category": "Technology"
+    },
+    {
+        "text": "In what year did the Titanic sink?",
+        "choices": ["A) 1905", "B) 1912", "C) 1918", "D) 1923"],
+        "answer": "B",
+        "category": "History"
+    },
+    {
+        "text": "What color is traditionally associated with peace?",
+        "choices": ["A) Red", "B) Green", "C) Blue", "D) White"],
+        "answer": "D",
+        "category": "General"
+    }
+]
